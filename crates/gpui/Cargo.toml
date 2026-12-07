@@ -1,6 +1,6 @@
 [package]
-name = "gpui"
-version = "0.2.2"
+name = "gpui-pre"
+version = "0.3.15"
 edition.workspace = true
 description = "Zed's GPU-accelerated UI framework"
 repository = "https://github.com/sunli829/gpui-fast"
@@ -12,6 +12,9 @@ keywords = ["desktop", "gui", "immediate"]
 categories = ["gui"]
 autobenches = false
 
+[lib]
+name = "gpui"
+path = "src/gpui.rs"
 
 [lints]
 workspace = true
@@ -54,10 +57,7 @@ hot-reload = [
     "dep:dioxus-devtools-types",
     "dep:smol",
     "dep:subsecond",
-]
-
-[lib]
-path = "src/gpui.rs"
+ ]
 
 [dependencies]
 accesskit.workspace = true
