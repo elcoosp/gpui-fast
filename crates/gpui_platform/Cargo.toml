@@ -64,7 +64,7 @@ required-features = ["bench-support"]
 
 [dependencies]
 anyhow.workspace = true
-gpui.workspace = true
+gpui-pre.workspace = true
 
 [dev-dependencies]
 bench_metrics.workspace = true
@@ -78,7 +78,7 @@ gpui_ios.workspace = true
 
 [target.'cfg(target_os = "windows")'.dependencies]
 gpui_windows.workspace = true
-gpui = { workspace = true, features = ["windows-manifest"] }
+gpui-pre = { workspace = true, features = ["windows-manifest"] }
 
 [target.'cfg(all(any(target_os = "linux", target_os = "freebsd"), not(target_env = "ohos")))'.dependencies]
 gpui_linux.workspace = true
